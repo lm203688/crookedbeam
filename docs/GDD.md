@@ -86,3 +86,11 @@ Open hypotheses to calibrate with real App Store data after release: whether the
 ## 9. Ship record
 
 Pipeline state is tracked in `RELEASE_STATUS.md`. This section is updated with the ASC app id, build id, review submission id, submission time and final review outcome once the release run completes.
+
+- App Store Connect app: Compile Errors: Crooked Beam, App Apple ID 6853908772, bundle `com.lixing.compileerrorsthecrookedbeam`, SKU `crookedbeam-ios-001`.
+- Version: 1.0, version id `a536b2ae-78cb-45d4-8aab-7045a92acb25`; copyright 2026 Xing Li; subtitle Light Every Lamp; description 3,672 characters; keywords 90; promotional text 146; support and marketing pages live; privacy policy URL live; categories GAMES / GAMES_PUZZLE / GAMES_BOARD; age FOUR_PLUS; price USD 3.99; availability 175 territories with only mainland China off; App Privacy Data Not Collected published; 8 iPhone 6.9-inch and 6 iPad 13-inch screenshots COMPLETE.
+- Archive: `lm203688/followdeck-ios` workflow `crookedbeam-ios-archive.yml`, run 52652497543 completed success on xcode-27 with Xcode 27 / iOS 27 SDK and Godot 4.8. The first dispatch run 52650206786 was auto-cancelled after 15 minutes queued on the xcode-27 runner pool and was redispatched unchanged.
+- Build: 1, build id `e675ea17-ddfa-47fb-9111-801589056d67`, VALID, minOsVersion 16.0, usesNonExemptEncryption false, bound to version 1.0 with HTTP 204.
+- Review recording: `crookedbeam-1.0-review-recording.mp4`, 90.5 s, 720x1280, 20 fps, h264, 1,334,391 bytes, md5 `b9cb296ab050f719d659381b9c31f239`; captured by review-lab x11-demo run 52650371739 from driver `drivers/crookedbeam.gd`; attached as `b70b2e4c-cd7c-4d4b-931c-f2f2ccca9c01` with asset state COMPLETE; review notes finalized at 3,435 characters.
+- Submission: `08971cea-87bd-4a2c-bc3e-b6cf644d5f21`, item `MDg5NzFjZWEtODdiZC00YTJjLWJjM2UtYjZjZjY0NGQ1ZjIxfDZ8ODk5MjkwMDIy`, submitted 2026-12-30T01:24:27.533Z; submission state WAITING_FOR_REVIEW and version state WAITING_FOR_REVIEW at submission time.
+- Outcome: pending App Review as of 2026-12-30. Update this record with the review result, READY_FOR_SALE link and real App Store Connect data when available; local Windows backup into the `TheCrookedBeam` folder is triggered only after READY_FOR_SALE.

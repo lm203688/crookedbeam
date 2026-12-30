@@ -71,7 +71,7 @@ puzzle,logic,laser,mirror,light,beam,lamp,grid,offline,minimal,deduce,brain,dail
 - iPhone 6.9 inch: store/iphone-01.png .. iphone-08.png (1320x2868)
 - iPad 13 inch: store/ipad-01.png .. ipad-06.png (2064x2752)
 
-## Review Notes (standard 2.1 answers; finalize after recording attachment)
+## Review Notes (final ASC notes, 3,435 characters including recording section)
 
 1. No login or account of any kind; all 90 rooms, six galleries, eight optic files and today's daily lamp are immediately accessible offline from BEGIN / DAILY LAMP / OPTICS CODEX / HOW TO PLAY. No user-generated content, communication, ads, subscriptions, in-app purchases or links out of the app.
 2. Core loop in three steps: read the emitter beam outward across the grid, tap a brass mirror to flip it to its other face so the beam bends ninety degrees, and light every glass lamp at the same time before the turn budget runs out. Lamps let the beam pass straight through.
@@ -83,14 +83,14 @@ puzzle,logic,laser,mirror,light,beam,lamp,grid,offline,minimal,deduce,brain,dail
 
 ## Submission checklist
 
-- [ ] GitHub repo pushed, Pages live (three URLs 200), CI green
-- [ ] ASC app record created, bundle ID registered
-- [ ] Metadata fields written and read back: name, subtitle, promo, keywords, description, support/marketing/privacy URLs, copyright `2026 Xing Li`, category GAMES / GAMES_PUZZLE / GAMES_BOARD, age rating truthful questionnaire
-- [ ] Price USD 3.99 set; availability 175 territories with only CHN excluded (174 on)
-- [ ] App Privacy published Data Not Collected
-- [ ] Build 1 VALID and bound to version 1.0
-- [ ] 8 iPhone + 6 iPad screenshots COMPLETE
-- [ ] Review recording attached COMPLETE, notes finalized
-- [ ] Review submission WAITING_FOR_REVIEW
-- [ ] Final ship record and postmortem appended to docs/GDD.md
+- [x] GitHub repo pushed, Pages live (three URLs 200), CI green
+- [x] ASC app record created, bundle ID registered
+- [x] Metadata fields written and read back: name, subtitle, promo, keywords, description, support/marketing/privacy URLs, copyright `2026 Xing Li`, category GAMES / GAMES_PUZZLE / GAMES_BOARD, age rating truthful questionnaire
+- [x] Price USD 3.99 set; availability 175 territories with only CHN excluded (174 on)
+- [x] App Privacy published Data Not Collected
+- [x] Build 1 VALID and bound to version 1.0
+- [x] 8 iPhone + 6 iPad screenshots COMPLETE
+- [x] Review recording attached COMPLETE, notes finalized
+- [x] Review submission WAITING_FOR_REVIEW
+- [ ] Final review outcome, postmortem and real ASC data appended to docs/GDD.md after the review decision
 - [ ] Local Windows backup on READY_FOR_SALE into the `TheCrookedBeam` folder under the iOS game backup directory on the Desktop (zip + extracted, excluding .git, .godot, build caches and all keys/tokens/credentials; update that folder's backup manifest Markdown and verification JSON)
