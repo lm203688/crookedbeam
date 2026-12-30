@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>Support - The Crooked Beam</title>
+<style>
+  @font-face { font-family:"Gallery Lato"; src:url("web/fonts/Lato-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  @font-face { font-family:"Gallery Lato"; src:url("web/fonts/Lato-Bold.ttf") format("truetype"); font-weight:700 900; font-display:swap; }
+  @font-face { font-family:"Gallery Mono"; src:url("web/fonts/ShareTechMono-Regular.ttf") format("truetype"); font-weight:400; font-display:swap; }
+  :root { --bg:#0a1220; --panel:rgba(18,34,56,.90); --line:rgba(52,82,114,.95); --gold:#f2c66d; --gold-hi:#f6d38a; --brass:#c98a3f; --ivory:#f2e7cc; --mint:#8fd4d8; --ember:#e0a458; --text:#f4ecd9; --muted:#9fb5c9; --dim:#6b839a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(700px 420px at 82% 0%, rgba(143,212,216,.14), transparent 65%), radial-gradient(600px 420px at 4% 30%, rgba(242,198,109,.10), transparent 65%), linear-gradient(180deg,#070d1a,#162a45 55%,#070d1a); color:var(--text); font-family:"Gallery Lato",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.7; }
+  a { color:var(--gold); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); background:rgba(8,16,30,.9); }
+  header .wrap { display:flex; align-items:center; gap:14px; min-height:62px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; font-family:"Gallery Mono",monospace; font-weight:400; letter-spacing:.06em; color:var(--text); }
+  .brand img { width:36px; height:36px; border-radius:9px; border:1px solid var(--line); }
+  .brand small { display:block; font-size:9px; letter-spacing:.2em; color:var(--mint); }
+  header nav { margin-left:auto; display:flex; gap:18px; font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  header nav a { color:var(--muted); } header nav a:hover { color:var(--gold); }
+  main { padding:52px 0 64px; }
+  .eyebrow { font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--mint); }
+  h1 { margin:8px 0 6px; font-size:clamp(38px,6vw,58px); line-height:1.02; font-weight:900; color:var(--ivory); }
+  .lede { font-size:18px; color:#dfe7ee; margin:0 0 24px; }
+  .contact { border:1px solid rgba(242,198,109,.6); background:linear-gradient(135deg, rgba(242,198,109,.11), rgba(18,34,56,.88)); padding:20px 24px; margin:0 0 24px; }
+  .contact b { display:block; font-family:"Gallery Mono",monospace; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+  .contact a { font-size:22px; font-weight:800; }
+  .contact p { margin:8px 0 0; color:var(--muted); font-size:15px; }
+  .faq { border:1px solid var(--line); background:var(--panel); padding:20px 24px; margin:0 0 14px; position:relative; }
+  .faq::before { content:attr(data-q); position:absolute; right:18px; top:18px; font-family:"Gallery Mono",monospace; font-size:11px; color:var(--dim); letter-spacing:.1em; }
+  .faq h2 { margin:0 0 8px; font-size:20px; color:var(--ivory); padding-right:56px; }
+  .faq p { margin:0 0 10px; color:#dfe7ee; } .faq p:last-child { margin-bottom:0; }
+  .faq ul { margin:6px 0 10px; padding-left:20px; color:#dfe7ee; } .faq li { margin-bottom:6px; } .faq li b { color:var(--gold-hi); }
+  code { font-family:"Gallery Mono",ui-monospace,Menlo,Consolas,monospace; color:var(--gold-hi); background:rgba(242,198,109,.08); padding:1px 5px; border:1px solid rgba(242,198,109,.18); }
+  footer { border-top:1px solid var(--line); padding:24px 0 38px; color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:10px 20px; justify-content:space-between; }
+  footer a { color:#eef1e2; font-weight:600; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="web/icon.png" alt="The Crooked Beam icon"><span>THE CROOKED BEAM<small>COMPILE ERRORS / VOLUME II</small></span></a>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main><div class="wrap">
+  <div class="eyebrow">Support</div>
+  <h1>Turn a mirror. Bend the beam. Light every lamp.</h1>
+  <p class="lede">The Crooked Beam is a solo offline mirror-and-light puzzle. If a room looks stuck or a tap does not bend the beam the way you expected, start here. Every answer is also one tap away in HOW TO PLAY inside the game.</p>
+
+  <div class="contact">
+    <b>Email support</b>
+    <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a>
+    <p>Please include your iPhone or iPad model, iOS version, the room number or daily date, and a short description of what happened. We usually reply within two business days.</p>
+  </div>
+
+  <div class="faq" data-q="01"><h2>How do I play a lamp room?</h2>
+    <p>Each room is a grid of ivory tiles, slate walls, brass mirrors, glass lamps and one emitter on the edge. The emitter sends a beam straight into the room. A beam travels tile by tile until it meets a mirror, which turns it ninety degrees, or a slate wall, which stops it. A beam passes straight through a glass lamp and lights it. When every lamp in the room is lit at the same time, the room is aligned and the puzzle is solved.</p>
+  </div>
+  <div class="faq" data-q="02"><h2>How do the brass mirrors work?</h2>
+    <p>Every mirror is double-sided and has exactly two faces. One face bends the beam left relative to its travel direction; the other bends it right. Tap a mirror to turn it to its other face. There is no third position, no lock and no mirror that cannot be turned. A mirror is shown as a brass bar on a tile with a clear slash direction, so its current face is always visible.</p>
+  </div>
+  <div class="faq" data-q="03"><h2>What are the turns, par and the beam budget?</h2>
+    <p>Each tap on a mirror costs one turn. Par is the smallest number of turns from the opening faces to the one working answer. Every room gives four spare turns beyond par, so the budget is par plus four. The top bar shows TURNS used out of the budget and PAR. If the counter reaches zero before every lamp is lit, the room reads BEAM SPENT; tap UNDO to lift the last turn or RESTART to return every mirror to its opening face. Neither costs anything.</p>
+  </div>
+  <div class="faq" data-q="04"><h2>What is the difference between CLEAN BEAM, STEADY BEAM and LATE BEAM?</h2>
+    <p>Aligning the room in exactly par turns earns CLEAN BEAM. Aligning within two turns over par earns STEADY BEAM. Aligning with any remaining budget earns LATE BEAM. You can replay any room from its cleared view and a better rating replaces the old one.</p>
+  </div>
+  <div class="faq" data-q="05"><h2>How many rooms, galleries and optical notes are there?</h2>
+    <p>There are 90 campaign rooms across six galleries of fifteen: <b>The Lamp Room</b> (5x5), <b>The Lower Gallery</b> (5x5-6x6), <b>The Signal Stair</b> (6x6), <b>The Keeper's Walk</b> (6x6-7x7), <b>The Storm Gallery</b> (7x7) and <b>The Lantern Crown</b> (7x7-8x8). Campaign rooms use four to ten brass mirrors and two or three glass lamps each. The eight optical notes are <b>The Quarter Mirror</b>, <b>The Steady Beam</b>, <b>The Crown Lamp</b>, <b>The Extra Turn</b>, <b>The Long Gallery</b>, <b>The Return Path</b>, <b>The Evening Light</b> and <b>The Crown Light</b>.</p>
+  </div>
+  <div class="faq" data-q="06"><h2>What does the Optics Codex do?</h2>
+    <p>Clearing the first room of each gallery files that gallery's note. Two late rooms in the first gallery, rooms 7 and 14, file The Return Path and The Evening Light, so the full set of eight is reachable inside the campaign. An optic file records the bench name, the rule and a short field note. Locked cards are dimmed and ignore taps.</p>
+  </div>
+  <div class="faq" data-q="07"><h2>What is the Daily Lamp?</h2>
+    <p>One seeded lamp room for each calendar date, the same for every player. The 365 dates of the year each have their own plate, mirror set and unique solution. It uses the same rules as the campaign. Closing it stores the best rating you have earned that date; there is no streak, no timer and no penalty for missing a day. Open it from the title screen at any time to see your stored result or replay it.</p>
+  </div>
+  <div class="faq" data-q="08"><h2>Are these real optical instruments or real laboratory rules?</h2>
+    <p>No. Every gallery, lamp room, mirror, lamp, optical note and rule in The Crooked Beam is original puzzle fiction written for the game. The rooms are made-up grid puzzles, not diagrams of a real optical device, and nothing in the game is advice about optics, engineering or safety. No real laboratory, company, person, event or document is referenced.</p>
+  </div>
+  <div class="faq" data-q="09"><h2>Does the game need an internet connection or an account?</h2>
+    <p>No. The Crooked Beam is fully offline. It has no ads, no in-app purchases, no subscriptions and no account. Progress is stored in one local file on your device, and SETTINGS lets you erase it after a second confirming tap. You can also switch the synthesized sound effects on or off in SETTINGS. Deleting and reinstalling the app also resets progress to a clean profile.</p>
+  </div>
+  <div class="faq" data-q="10"><h2>Accessibility and readability</h2>
+    <p>Every tile state is readable without colour alone: mirrors are brass bars drawn at the angle of their face, lit lamps are bright rings with a warm glow, dark lamps are outlined rings with a dim lens, slate walls carry a chiselled diagonal seam, and the emitter shows a clear arrowhead for its fixed direction. The beam itself is a bright core with a soft halo, so its path can be traced on dark tiles. Sound is optional. The layout reflows for tall phones and tablets.</p>
+  </div>
+  <div class="faq" data-q="11"><h2>I think a room cannot be solved, or my progress did not save. What should I do?</h2>
+    <p>Every campaign room and every daily lamp was built with a stored answer and is independently checked by trying every possible face of every mirror; a plate enters the game only when exactly one face pattern lights all its lamps. Before each build the rule engine is re-checked by more than 11,000 automated rule assertions, the interface passes more than 350 automated UI checks, and the full 90-room campaign is aligned end-to-end in the automated UI test. If a room looks impossible, first tap RESTART to open its original faces, then follow the beam from the emitter outward. If it still fails, email the room number (or daily date), a screenshot and your device details.</p>
+  </div>
+</div></main>
+<footer><div class="wrap"><span>&copy; 2026 The Crooked Beam / Compile Errors: Volume II</span><span><a href="index.html">Home</a> / <a href="privacy.html">Privacy</a> / <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a></span></div></footer>
+</body>
+</html>
